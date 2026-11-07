@@ -16,7 +16,7 @@ PAGES
 index.html — Landing page and Let's fix it WhatsApp inquiry form.
 services.html — OS, networking, hardware, device setup, and software development and maintenance services.
 how-it-works.html — The steps for getting tech help.
-meet-tereeza.html — Meet Samuel Nangoli and the team, including Matthew Mukasa and Tumusiime Marvin.
+meet-tereeza.html — Meet Samuel Nangoli and the team, including Matthew Mukasa, Tumusiime Marvin and Feta Jordan.
 Team buttons select a service and carry a team-member preference into the inquiry.
 
 INQUIRIES
@@ -38,3 +38,10 @@ PUBLISH OR EDIT
 Upload all four HTML pages, favicon.svg and the complete assets folder to a static host.
 Shared appearance is in assets/site.css. Shared behavior is in assets/site.js.
 The original supplied logos and portrait are also in assets.
+
+TEAM UPDATE — 7 NOVEMBER 2026
+Feta Jordan — IT Hardware and Maintenance.
+Computer repair and maintenance, servicing and troubleshooting.
+The supplied portrait is served as responsive 320px/640px WebP images.
+Feta’s support button selects hardware support and carries his name into the inquiry.
+All existing pages, branding and team profiles are preserved.

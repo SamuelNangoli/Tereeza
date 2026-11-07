@@ -39,3 +39,7 @@ All favicon formats are derived directly from the supplied `tereeza-icon-dark-51
 ## Team portrait — 1 November 2026
 
 `assets/tumusiime-marvin.webp` is an optimized copy of the supplied `marvin.PNG` portrait, used for Tumusiime Marvin’s team avatar. The original is retained as `assets/tumusiime-marvin-original.png`. The website fits the portrait into the existing responsive avatar frame using CSS; the supplied photo itself is unchanged.
+
+## Feta Jordan portrait — 7 November 2026
+
+`assets/feta-jordan.webp` (640 × 853) and `assets/feta-jordan-320.webp` (320 × 427) are responsive WebP exports of the supplied `IMG_0111.JPEG`. The exports correct orientation, resize with Lanczos resampling and omit camera metadata. The image content is unchanged. CSS positions the portrait within the existing desktop and mobile team avatar frames. The original photograph remains unchanged outside the website package.

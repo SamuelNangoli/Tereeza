@@ -80,7 +80,8 @@
     if (selected) service.value = selected;
     const teamMembers = new Map([
       ['matthew-mukasa', 'Matthew Mukasa'],
-      ['tumusiime-marvin', 'Tumusiime Marvin']
+      ['tumusiime-marvin', 'Tumusiime Marvin'],
+      ['feta-jordan', 'Feta Jordan']
     ]);
     let selectedMember = teamMembers.get(inquiryParams.get('team'));
     const teamPreference = document.getElementById('team-preference');
