@@ -16,7 +16,7 @@ PAGES
 index.html — Landing page and Let's fix it WhatsApp inquiry form.
 services.html — OS, networking, hardware, device setup, and software development and maintenance services.
 how-it-works.html — The steps for getting tech help.
-meet-tereeza.html — Meet Samuel Nangoli and the team, including Matthew Mukasa, Tumusiime Marvin and Feta Jordan.
+meet-tereeza.html — Meet Samuel Nangoli and the team, including Matthew Mukasa, Tumusiime Marvin, Feta Jordan and Wallace William Waako.
 Team buttons select a service and carry a team-member preference into the inquiry.
 
 INQUIRIES
@@ -45,3 +45,11 @@ Computer repair and maintenance, servicing and troubleshooting.
 The supplied portrait is served as responsive 320px/640px WebP images.
 Feta’s support button selects hardware support and carries his name into the inquiry.
 All existing pages, branding and team profiles are preserved.
+
+TEAM UPDATE — 8 NOVEMBER 2026
+Wallace William Waako — Camera Installation and Troubleshooting.
+His profile covers camera installation, setup and configuration, and connection
+and picture troubleshooting. The supplied photo is cropped for the existing
+team avatar and served as responsive 320px/520px WebP images.
+The camera support button selects the camera service and carries his name
+into the inquiry form. Existing team profiles are preserved.

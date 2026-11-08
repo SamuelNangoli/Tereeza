@@ -11,10 +11,10 @@ A responsive website for Tereeza's everyday tech services, built with HTML, CSS 
 - Five service areas, including software development and open-source maintenance, plus networking with Wi-Fi, LAN, router configuration and network protection.
 - Light and dark modes with a saved preference.
 - Mobile navigation and accessible form controls.
-- Team profiles for Matthew Mukasa (Software Engineer), Tumusiime Marvin (Network Engineer) and Feta Jordan (IT Hardware and Maintenance), with specialties and service inquiries that carry a team-member preference.
-- Service buttons that select the matching option in the Home inquiry form.
+- Team profiles for Matthew Mukasa (Software Engineer), Tumusiime Marvin (Network Engineer), Feta Jordan (IT Hardware and Maintenance) and Wallace William Waako (Camera Installation and Troubleshooting), with specialties and service inquiries that carry a team-member preference.
+- Service buttons that select the matching option in the Home inquiry form, including camera installation and troubleshooting inquiries.
 - A WhatsApp inquiry flow that prepares a message for the visitor to review and send.
-- Original Tereeza logos, Samuel Nangoli's founder portrait, and Tumusiime Marvin's supplied team photo, and Feta Jordan's responsive WebP portrait.
+- Original Tereeza logos, Samuel Nangoli’s founder portrait, and supplied portraits for Tumusiime Marvin, Feta Jordan and Wallace William Waako.
 
 ## Preview locally
 

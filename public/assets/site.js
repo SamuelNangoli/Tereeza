@@ -72,6 +72,7 @@
       ['networking', 'Networking & troubleshooting'],
       ['wifi', 'Networking & troubleshooting'],
       ['hardware', 'Hardware troubleshooting'],
+      ['cameras', 'Camera installation & troubleshooting'],
       ['setup', 'Device setup & tune-ups'],
       ['software', 'Software development & maintenance']
     ]);
@@ -81,7 +82,8 @@
     const teamMembers = new Map([
       ['matthew-mukasa', 'Matthew Mukasa'],
       ['tumusiime-marvin', 'Tumusiime Marvin'],
-      ['feta-jordan', 'Feta Jordan']
+      ['feta-jordan', 'Feta Jordan'],
+      ['wallace-william-waako', 'Wallace William Waako']
     ]);
     let selectedMember = teamMembers.get(inquiryParams.get('team'));
     const teamPreference = document.getElementById('team-preference');

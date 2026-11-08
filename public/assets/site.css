@@ -68,6 +68,7 @@ h1,h2,h3,.footer-heading{font-family:Manrope,'Manrope Offline',Arial,Helvetica,s
 .team-avatar-photo{position:relative;overflow:hidden}
 .team-avatar-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
 .team-avatar-feta img{object-position:center 22%}
+.team-avatar-wallace img{object-position:center 18%}
 .team-role{font-size:14px;font-weight:500;color:var(--muted);margin-bottom:8px}
 .team-profile h3{font-size:18px;font-weight:600;line-height:1.45;letter-spacing:-.35px;margin-bottom:7px}
 .team-specialty{font-size:14px;font-weight:500;color:var(--accent);line-height:1.6}

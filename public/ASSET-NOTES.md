@@ -43,3 +43,7 @@ All favicon formats are derived directly from the supplied `tereeza-icon-dark-51
 ## Feta Jordan portrait — 7 November 2026
 
 `assets/feta-jordan.webp` (640 × 853) and `assets/feta-jordan-320.webp` (320 × 427) are responsive WebP exports of the supplied `IMG_0111.JPEG`. The exports correct orientation, resize with Lanczos resampling and omit camera metadata. The image content is unchanged. CSS positions the portrait within the existing desktop and mobile team avatar frames. The original photograph remains unchanged outside the website package.
+
+## Wallace William Waako portrait — 8 November 2026
+
+`assets/wallace-william-waako.webp` (520 × 693) and `assets/wallace-william-waako-320.webp` (320 × 427) are optimized WebP exports of the supplied `www.jpeg` (960 × 1280). The crop (300, 585, 820, 1278) reduces the excess sky and focuses the team avatar on Wallace’s face and upper body. Camera metadata is omitted; the face and image content are not retouched. The supplied original remains unchanged outside the website package.
