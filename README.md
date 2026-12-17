@@ -1,68 +1,35 @@
 # Tereeza
 
-A responsive website for Tereeza's everyday tech services, built with HTML, CSS and JavaScript.
+Tereeza's responsive service website: friendly IT support, repairs and upgrades, networking, CCTV, website development, booking and payment systems, custom software, dashboards and ongoing technical support.
 
-## Features
+## Run locally
 
-- Separate Home, Services, How it works and Meet Tereeza pages with the updated image-led layouts.
-- Manrope headings and Inter body text via Google Fonts, with matching offline fallbacks.
-- Original emerald, midnight and warm amber palette in light and dark modes.
-- Service-category filtering and the supplied Tereeza favicon in browser and device formats.
-- Five service areas, including software development and open-source maintenance, plus networking with Wi-Fi, LAN, router configuration and network protection.
-- Light and dark modes with a saved preference.
-- Mobile navigation and accessible form controls.
-- Team profiles for Matthew Mukasa (Software Engineer), Tumusiime Marvin (Network Engineer), Feta Jordan (IT Hardware and Maintenance) and Wallace William Waako (Camera Installation and Troubleshooting), with specialties and service inquiries that carry a team-member preference.
-- Service buttons that select the matching option in the Home inquiry form, including camera installation and troubleshooting inquiries.
-- A WhatsApp inquiry flow that prepares a message for the visitor to review and send.
-- Original Tereeza logos, Samuel Nangoli’s founder portrait, and supplied portraits for Tumusiime Marvin, Feta Jordan and Wallace William Waako.
-
-## Preview locally
-
-Open `public/index.html` directly in a browser, or serve the `public` folder:
+From the repository root:
 
 ```sh
 python3 -m http.server 8000 --directory public
 ```
 
-Then open <http://localhost:8000>.
+Open http://localhost:8000. No dependency installation, build step or backend is required.
 
-No packages, build step, environment variables or backend are required. Internet access and WhatsApp access are needed to send an inquiry.
+## Deploy
 
-## Deploy on Vercel
+The existing Vercel configuration serves the `public` directory and enables clean URLs. Keep the root directory at the repository root, the framework set to Other, and the output directory set to `public`. The existing domain and deployment settings should not need to change.
 
-1. In Vercel, choose **Add New → Project**.
-2. Import **SamuelNangoli/Tereeza** from GitHub.
-3. Keep **Root Directory** at the repository root (`./`).
-4. Use **Other** as the framework, an empty **Build Command**, and `public` as the **Output Directory**.
-5. Select **Deploy**.
+## Website structure
 
-The included `vercel.json` provides these settings and enables clean page URLs such as `/services`, `/how-it-works` and `/meet-tereeza`.
+- `public/index.html`: redesigned homepage, services, hardware upgrades, web & software, process, team, inquiries and FAQs.
+- `public/assets/site.css`: responsive light/dark styling.
+- `public/assets/site.js`: filters, navigation, theme preference and WhatsApp quotation preparation.
+- `public/services.html`, `public/how-it-works.html` and `public/meet-tereeza.html`: compatibility redirects to the matching homepage sections.
+- `public/assets/hero.webp`, `hardware.webp` and `web.webp`: illustrative AI-generated imagery, compressed for web delivery.
+- Existing brand assets, portraits, favicon and licenses are retained.
 
-Configuration reference: [Vercel project configuration](https://vercel.com/docs/project-configuration/vercel-json).
-
-## Files
-
-```text
-public/
-  index.html
-  services.html
-  how-it-works.html
-  meet-tereeza.html
-  favicon.svg
-  assets/
-    site.css
-    site.js
-    ...logos and founder portrait
-vercel.json
-```
-
-Update page content in the four HTML files, shared appearance in `public/assets/site.css`, and shared behavior in `public/assets/site.js`.
+The site prepares a quotation inquiry and opens WhatsApp only when a visitor chooses to do so. It does not submit inquiries to a server or process payments.
 
 ## Contact
 
-- WhatsApp: [+256 753 480 959](https://wa.me/256753480959)
-- Instagram: [@tereezatech](https://www.instagram.com/tereezatech/)
-
-Inquiries are sent only when the visitor sends the prepared message in WhatsApp. The website does not store inquiries on a server.
-
-See `public/ASSET-NOTES.md` for image provenance, font licenses and the plan for replacing the supporting service imagery with the original service posters.
+- WhatsApp: +256 753 480 959
+- Email: tereezatech@gmail.com
+- Instagram: @tereezatech
+- Website: https://tereeza.trenttech.online/
